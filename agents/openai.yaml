@@ -1,0 +1,5 @@
+interface:
+  display_name: "Easy ImageGen in Codex"
+  short_description: "Use third-party image APIs safely from Codex"
+  default_prompt: "Use $easy-imagegen-in-codex to configure and verify my third-party image API."
+
